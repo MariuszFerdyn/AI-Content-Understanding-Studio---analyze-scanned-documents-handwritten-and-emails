@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "indexName": "lab664-rental-v2-managed-c65b525338ec",
+  "corpusHash": "97fc0fadd0e452a620c8cb9c454770dacc053dfdfb78a6e9449b43f368671fda",
+  "indexFingerprint": "c65b525338ecdf32ecef4356d92a9b22b2eb1ca6d5e763e2dadfadfd3548e51c",
+  "search": {
+    "resourceId": "/subscriptions/3b393ccb-47e3-4dea-9004-0c1085b5aba6/resourceGroups/mmi-sample-vendors/providers/Microsoft.Search/searchServices/fibey-iq-search",
+    "location": "West US 2",
+    "sku": "basic"
+  },
+  "storage": {
+    "kind": "blob",
+    "resourceId": "/subscriptions/3b393ccb-47e3-4dea-9004-0c1085b5aba6/resourceGroups/mmi-sample-vendors/providers/Microsoft.Storage/storageAccounts/mmisamplestorage",
+    "containerName": "lab664-rental-v2-c65b525338ec"
+  }
+}

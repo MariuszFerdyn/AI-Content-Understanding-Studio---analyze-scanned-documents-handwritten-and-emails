@@ -1,0 +1,818 @@
+{
+  "source": "auto-claims-v3-gptimage2",
+  "synthetic": true,
+  "datasetHash": "bc965f1e10a708d0d35d0ffa36473aafef340c233c255930023716c200799d52",
+  "labelOrigin": "Source manifest document groups and authored case facts; not model predictions or proof that every service split is semantically wrong when groups differ. The original eight claim-document groups per customer used the regenerated gpt-image-2 source. Supplemental 1099-A forms are retained unchanged from the previous lab dataset and appended as the ninth group. The towing invoice groups in packet-03 and packet-05 retain only their first source page; the repair-estimate continuation pages were intentionally omitted. Packet-08 now uses a revised digital repair estimate on page 1 with separate parts and labor schedules; its duplicate two-page glass document (original pages 8-9) has been removed. The other packet-08 pages retain the original source. Packet-09's follow-up claim assessment sheet (original page 6, second page of the loss-intake source) is omitted; its first intake page and every other retained page are unchanged. Packet-03 includes a separate Sonoran Ridge Auto Repair estimate immediately after the original Desert Gate estimate; it was generated with the supplied OmniGen synth-doc renderer and retains the original USD 250 deductible.",
+  "packets": [
+    {
+      "id": "packet-01",
+      "sourceBatch": "auto-claim-batch-1",
+      "claimId": "CMM-26-467202",
+      "claimant": "Danielle Ortiz",
+      "region": "TX",
+      "scenario": "rear-end-collision",
+      "file": "packets/packet-01.pdf",
+      "pages": 13,
+      "sha256": "87ef2277c0d1273790a47439cbfcb4d1f5a93eb0e3fc2e576ba185b92cc63fd4",
+      "expectedDocuments": [
+        {
+          "sourceId": "01-card",
+          "title": "Roadside membership card",
+          "category": "id_document",
+          "start": 1,
+          "end": 1
+        },
+        {
+          "sourceId": "02-policy",
+          "title": "Policy declarations and endorsements",
+          "category": "other",
+          "start": 2,
+          "end": 4
+        },
+        {
+          "sourceId": "03-claim_form",
+          "title": "Loss intake and assessment",
+          "category": "other",
+          "start": 5,
+          "end": 6
+        },
+        {
+          "sourceId": "04-incident_report",
+          "title": "Police incident record",
+          "category": "other",
+          "start": 7,
+          "end": 7
+        },
+        {
+          "sourceId": "05-estimate",
+          "title": "Itemized repair assessment",
+          "category": "repair_estimate",
+          "start": 8,
+          "end": 8
+        },
+        {
+          "sourceId": "06-handwriting",
+          "title": "Driver or owner statement",
+          "category": "other",
+          "start": 9,
+          "end": 9
+        },
+        {
+          "sourceId": "07-invoice",
+          "title": "Rental billing and vehicle condition",
+          "category": "other",
+          "start": 10,
+          "end": 11
+        },
+        {
+          "sourceId": "08-inspection",
+          "title": "Workshop damage inspection",
+          "category": "other",
+          "start": 12,
+          "end": 12
+        },
+        {
+          "sourceId": "09-form-1099-a",
+          "title": "2025 Form 1099-A supplemental tax test",
+          "category": "tax_1099a",
+          "start": 13,
+          "end": 13
+        }
+      ],
+      "expectedRepair": {
+        "vehicle": "2022 Honda CR-V EX",
+        "vin": "7FARW1H55NA510781",
+        "odometer": 36420
+      }
+    },
+    {
+      "id": "packet-02",
+      "sourceBatch": "auto-claim-batch-2",
+      "claimId": "ASA-25-615743",
+      "claimant": "Victor Bennett",
+      "region": "WA",
+      "scenario": "parking-hit-and-run",
+      "file": "packets/packet-02.pdf",
+      "pages": 11,
+      "sha256": "9539d6fe4047c0f445ca202fed235dbe8ffc86d020ffd9c8fa0af2a6c2d20265",
+      "expectedDocuments": [
+        {
+          "sourceId": "01-card",
+          "title": "Roadside membership card",
+          "category": "id_document",
+          "start": 1,
+          "end": 1
+        },
+        {
+          "sourceId": "02-policy",
+          "title": "Policy declarations and endorsements",
+          "category": "other",
+          "start": 2,
+          "end": 3
+        },
+        {
+          "sourceId": "03-claim_form",
+          "title": "Loss intake and assessment",
+          "category": "other",
+          "start": 4,
+          "end": 4
+        },
+        {
+          "sourceId": "04-incident_report",
+          "title": "Police incident record",
+          "category": "other",
+          "start": 5,
+          "end": 5
+        },
+        {
+          "sourceId": "05-estimate",
+          "title": "Itemized repair assessment",
+          "category": "repair_estimate",
+          "start": 6,
+          "end": 6
+        },
+        {
+          "sourceId": "06-handwriting",
+          "title": "Driver or owner statement",
+          "category": "other",
+          "start": 7,
+          "end": 7
+        },
+        {
+          "sourceId": "07-invoice",
+          "title": "Replacement rental and handover",
+          "category": "other",
+          "start": 8,
+          "end": 9
+        },
+        {
+          "sourceId": "08-inspection",
+          "title": "Workshop damage inspection",
+          "category": "other",
+          "start": 10,
+          "end": 10
+        },
+        {
+          "sourceId": "09-form-1099-a",
+          "title": "2025 Form 1099-A supplemental tax test",
+          "category": "tax_1099a",
+          "start": 11,
+          "end": 11
+        }
+      ],
+      "expectedRepair": {
+        "vehicle": "2020 Subaru Outback Premium",
+        "vin": "4S4BTACC1LA511562",
+        "odometer": 62715
+      }
+    },
+    {
+      "id": "packet-03",
+      "sourceBatch": "auto-claim-batch-3",
+      "claimId": "SCI-25-526383",
+      "claimant": "Laila Haddad",
+      "region": "AZ",
+      "scenario": "theft-recovery",
+      "file": "packets/packet-03.pdf",
+      "pages": 13,
+      "sha256": "7229eb2559266dd9570b5f1c1798986fcf7a0cbc62ee8248a1e702be7f0ee6cf",
+      "expectedDocuments": [
+        {
+          "sourceId": "01-card",
+          "title": "Roadside membership card",
+          "category": "id_document",
+          "start": 1,
+          "end": 1
+        },
+        {
+          "sourceId": "02-policy",
+          "title": "Policy declarations and endorsements",
+          "category": "other",
+          "start": 2,
+          "end": 4
+        },
+        {
+          "sourceId": "03-claim_form",
+          "title": "Loss intake and assessment",
+          "category": "other",
+          "start": 5,
+          "end": 6
+        },
+        {
+          "sourceId": "04-incident_report",
+          "title": "Police incident record",
+          "category": "other",
+          "start": 7,
+          "end": 7
+        },
+        {
+          "sourceId": "05-estimate",
+          "title": "Itemized repair assessment",
+          "category": "repair_estimate",
+          "start": 8,
+          "end": 8
+        },
+        {
+          "sourceId": "10-estimate-secondary",
+          "title": "Independent repair estimate - Sonoran Ridge Auto Repair",
+          "category": "repair_estimate",
+          "start": 9,
+          "end": 9
+        },
+        {
+          "sourceId": "06-handwriting",
+          "title": "Driver or owner statement",
+          "category": "other",
+          "start": 10,
+          "end": 10
+        },
+        {
+          "sourceId": "07-invoice",
+          "title": "Recovery towing invoice (page 1 excerpt)",
+          "category": "other",
+          "start": 11,
+          "end": 11
+        },
+        {
+          "sourceId": "08-inspection",
+          "title": "Workshop damage inspection",
+          "category": "other",
+          "start": 12,
+          "end": 12
+        },
+        {
+          "sourceId": "09-form-1099-a",
+          "title": "2025 Form 1099-A supplemental tax test",
+          "category": "tax_1099a",
+          "start": 13,
+          "end": 13
+        }
+      ],
+      "expectedRepair": {
+        "vehicle": "2023 Kia Sportage LX",
+        "vin": "KNDPMCAC0PA512343",
+        "odometer": 23180
+      }
+    },
+    {
+      "id": "packet-04",
+      "sourceBatch": "auto-claim-batch-4",
+      "claimId": "ARC-26-739979",
+      "claimant": "Marcus Coleman",
+      "region": "CO",
+      "scenario": "hail-paintless-repair",
+      "file": "packets/packet-04.pdf",
+      "pages": 12,
+      "sha256": "1c6b787bdc91f8b12211bfeb1762b9c14e2c68a85726a6e70c687db1bc088ebc",
+      "expectedDocuments": [
+        {
+          "sourceId": "01-card",
+          "title": "Roadside membership card",
+          "category": "id_document",
+          "start": 1,
+          "end": 1
+        },
+        {
+          "sourceId": "02-policy",
+          "title": "Policy declarations and endorsements",
+          "category": "other",
+          "start": 2,
+          "end": 3
+        },
+        {
+          "sourceId": "03-claim_form",
+          "title": "Loss intake and assessment",
+          "category": "other",
+          "start": 4,
+          "end": 4
+        },
+        {
+          "sourceId": "04-incident_report",
+          "title": "Customer-reported incident record",
+          "category": "other",
+          "start": 5,
+          "end": 5
+        },
+        {
+          "sourceId": "05-estimate",
+          "title": "Itemized repair assessment",
+          "category": "repair_estimate",
+          "start": 6,
+          "end": 7
+        },
+        {
+          "sourceId": "06-handwriting",
+          "title": "Driver or owner statement",
+          "category": "other",
+          "start": 8,
+          "end": 8
+        },
+        {
+          "sourceId": "07-claim_form",
+          "title": "PDR panel supplement and quality control",
+          "category": "other",
+          "start": 9,
+          "end": 10
+        },
+        {
+          "sourceId": "08-inspection",
+          "title": "Workshop damage inspection",
+          "category": "other",
+          "start": 11,
+          "end": 11
+        },
+        {
+          "sourceId": "09-form-1099-a",
+          "title": "2025 Form 1099-A supplemental tax test",
+          "category": "tax_1099a",
+          "start": 12,
+          "end": 12
+        }
+      ],
+      "expectedRepair": {
+        "vehicle": "2024 Mazda CX-5 2.5 S Preferred",
+        "vin": "JM3KFBCM6RA513124",
+        "odometer": 17845
+      }
+    },
+    {
+      "id": "packet-05",
+      "sourceBatch": "auto-claim-batch-5",
+      "claimId": "PRC-25-862846",
+      "claimant": "Sofia Navarro",
+      "region": "FL",
+      "scenario": "curb-and-suspension",
+      "file": "packets/packet-05.pdf",
+      "pages": 10,
+      "sha256": "6c7104afd8a160719c26e7dc6c93483132356f2b9659097fe9901121dfec8bce",
+      "expectedDocuments": [
+        {
+          "sourceId": "01-card",
+          "title": "Roadside membership card",
+          "category": "id_document",
+          "start": 1,
+          "end": 1
+        },
+        {
+          "sourceId": "02-policy",
+          "title": "Policy declarations and endorsements",
+          "category": "other",
+          "start": 2,
+          "end": 3
+        },
+        {
+          "sourceId": "03-claim_form",
+          "title": "Loss intake and assessment",
+          "category": "other",
+          "start": 4,
+          "end": 4
+        },
+        {
+          "sourceId": "04-incident_report",
+          "title": "Customer-reported incident record",
+          "category": "other",
+          "start": 5,
+          "end": 5
+        },
+        {
+          "sourceId": "05-estimate",
+          "title": "Itemized repair assessment",
+          "category": "repair_estimate",
+          "start": 6,
+          "end": 6
+        },
+        {
+          "sourceId": "06-handwriting",
+          "title": "Driver or owner statement",
+          "category": "other",
+          "start": 7,
+          "end": 7
+        },
+        {
+          "sourceId": "07-invoice",
+          "title": "Towing invoice (page 1 excerpt)",
+          "category": "other",
+          "start": 8,
+          "end": 8
+        },
+        {
+          "sourceId": "08-inspection",
+          "title": "Workshop damage inspection",
+          "category": "other",
+          "start": 9,
+          "end": 9
+        },
+        {
+          "sourceId": "09-form-1099-a",
+          "title": "2025 Form 1099-A supplemental tax test",
+          "category": "tax_1099a",
+          "start": 10,
+          "end": 10
+        }
+      ],
+      "expectedRepair": {
+        "vehicle": "2019 Toyota Corolla LE",
+        "vin": "5YFEPMAE3KA513905",
+        "odometer": 94360
+      }
+    },
+    {
+      "id": "packet-06",
+      "sourceBatch": "auto-claim-batch-6",
+      "claimId": "PMM-26-321506",
+      "claimant": "Arthur Mensah",
+      "region": "IL",
+      "scenario": "intersection-liability-dispute",
+      "file": "packets/packet-06.pdf",
+      "pages": 13,
+      "sha256": "2914140cf5167e60fdf980bae3e4723bf17fe808245b02eeb1beb8e28945fb50",
+      "expectedDocuments": [
+        {
+          "sourceId": "01-card",
+          "title": "Roadside membership card",
+          "category": "id_document",
+          "start": 1,
+          "end": 1
+        },
+        {
+          "sourceId": "02-policy",
+          "title": "Policy declarations and endorsements",
+          "category": "other",
+          "start": 2,
+          "end": 4
+        },
+        {
+          "sourceId": "03-claim_form",
+          "title": "Loss intake and assessment",
+          "category": "other",
+          "start": 5,
+          "end": 6
+        },
+        {
+          "sourceId": "04-incident_report",
+          "title": "Police incident record",
+          "category": "other",
+          "start": 7,
+          "end": 8
+        },
+        {
+          "sourceId": "05-estimate",
+          "title": "Itemized repair assessment",
+          "category": "repair_estimate",
+          "start": 9,
+          "end": 9
+        },
+        {
+          "sourceId": "06-handwriting",
+          "title": "Driver or owner statement",
+          "category": "other",
+          "start": 10,
+          "end": 10
+        },
+        {
+          "sourceId": "07-claim_form",
+          "title": "Evidence chronology and liability review",
+          "category": "other",
+          "start": 11,
+          "end": 11
+        },
+        {
+          "sourceId": "08-inspection",
+          "title": "Workshop damage inspection",
+          "category": "other",
+          "start": 12,
+          "end": 12
+        },
+        {
+          "sourceId": "09-form-1099-a",
+          "title": "2025 Form 1099-A supplemental tax test",
+          "category": "tax_1099a",
+          "start": 13,
+          "end": 13
+        }
+      ],
+      "expectedRepair": {
+        "vehicle": "2021 Ford Escape SE",
+        "vin": "1FMCU0G63MA514686",
+        "odometer": 51840
+      }
+    },
+    {
+      "id": "packet-07",
+      "sourceBatch": "auto-claim-batch-7",
+      "claimId": "CDA-25-239878",
+      "claimant": "Priya Raman",
+      "region": "LA",
+      "scenario": "flood-total-loss-assessment",
+      "file": "packets/packet-07.pdf",
+      "pages": 13,
+      "sha256": "5eb468325e0f55c66e9b2e911a16decc2d66ae62ec67ff322a77d0111126d35e",
+      "expectedDocuments": [
+        {
+          "sourceId": "01-card",
+          "title": "Roadside membership card",
+          "category": "id_document",
+          "start": 1,
+          "end": 1
+        },
+        {
+          "sourceId": "02-policy",
+          "title": "Policy declarations and endorsements",
+          "category": "other",
+          "start": 2,
+          "end": 3
+        },
+        {
+          "sourceId": "03-claim_form",
+          "title": "Loss intake and assessment",
+          "category": "other",
+          "start": 4,
+          "end": 5
+        },
+        {
+          "sourceId": "04-incident_report",
+          "title": "Customer-reported incident record",
+          "category": "other",
+          "start": 6,
+          "end": 6
+        },
+        {
+          "sourceId": "05-estimate",
+          "title": "Itemized repair assessment",
+          "category": "repair_estimate",
+          "start": 7,
+          "end": 8
+        },
+        {
+          "sourceId": "06-handwriting",
+          "title": "Driver or owner statement",
+          "category": "other",
+          "start": 9,
+          "end": 9
+        },
+        {
+          "sourceId": "07-invoice",
+          "title": "Comparable valuation and proposed settlement",
+          "category": "other",
+          "start": 10,
+          "end": 11
+        },
+        {
+          "sourceId": "08-inspection",
+          "title": "Workshop damage inspection",
+          "category": "other",
+          "start": 12,
+          "end": 12
+        },
+        {
+          "sourceId": "09-form-1099-a",
+          "title": "2025 Form 1099-A supplemental tax test",
+          "category": "tax_1099a",
+          "start": 13,
+          "end": 13
+        }
+      ],
+      "expectedRepair": {
+        "vehicle": "2020 Volkswagen Jetta S",
+        "vin": "3VWC57BU3LA515467",
+        "odometer": 89725
+      }
+    },
+    {
+      "id": "packet-08",
+      "sourceBatch": "auto-claim-batch-8",
+      "claimId": "SLI-26-394117",
+      "claimant": "Ethan Park",
+      "region": "CA",
+      "scenario": "windshield-and-calibration",
+      "file": "packets/packet-08.pdf",
+      "pages": 9,
+      "sha256": "7c91fa895764c6d40193bf8f8de6612380fced3e2bfb978c752657ae417ae53d",
+      "expectedDocuments": [
+        {
+          "sourceId": "05-estimate",
+          "title": "Itemized repair assessment",
+          "category": "repair_estimate",
+          "start": 1,
+          "end": 1
+        },
+        {
+          "sourceId": "01-card",
+          "title": "Roadside membership card",
+          "category": "id_document",
+          "start": 2,
+          "end": 2
+        },
+        {
+          "sourceId": "02-policy",
+          "title": "Policy declarations and endorsements",
+          "category": "other",
+          "start": 3,
+          "end": 4
+        },
+        {
+          "sourceId": "03-claim_form",
+          "title": "Loss intake and assessment",
+          "category": "other",
+          "start": 5,
+          "end": 5
+        },
+        {
+          "sourceId": "04-incident_report",
+          "title": "Customer-reported incident record",
+          "category": "other",
+          "start": 6,
+          "end": 6
+        },
+        {
+          "sourceId": "06-handwriting",
+          "title": "Driver or owner statement",
+          "category": "other",
+          "start": 7,
+          "end": 7
+        },
+        {
+          "sourceId": "09-form-1099-a",
+          "title": "2025 Form 1099-A supplemental tax test",
+          "category": "tax_1099a",
+          "start": 8,
+          "end": 8
+        },
+        {
+          "sourceId": "08-inspection",
+          "title": "Workshop damage inspection",
+          "category": "other",
+          "start": 9,
+          "end": 9
+        }
+      ],
+      "expectedRepair": {
+        "vehicle": "2022 Hyundai IONIQ 5 SE",
+        "vin": "KM8KNDAF4NA516248",
+        "odometer": 30910
+      }
+    },
+    {
+      "id": "packet-09",
+      "sourceBatch": "auto-claim-batch-9",
+      "claimId": "MCM-25-998392",
+      "claimant": "Grace Okafor",
+      "region": "NY",
+      "scenario": "animal-strike",
+      "file": "packets/packet-09.pdf",
+      "pages": 11,
+      "sha256": "3e77ede596abd387dfe9a14a116249c715ce59a8d6c9edec034d2c630d32c5b8",
+      "expectedDocuments": [
+        {
+          "sourceId": "05-estimate",
+          "title": "Itemized repair assessment",
+          "category": "repair_estimate",
+          "start": 1,
+          "end": 1
+        },
+        {
+          "sourceId": "01-card",
+          "title": "Roadside membership card",
+          "category": "id_document",
+          "start": 2,
+          "end": 2
+        },
+        {
+          "sourceId": "02-policy",
+          "title": "Policy declarations and endorsements",
+          "category": "other",
+          "start": 3,
+          "end": 4
+        },
+        {
+          "sourceId": "03-claim_form",
+          "title": "Loss intake (follow-up assessment omitted)",
+          "category": "other",
+          "start": 5,
+          "end": 5
+        },
+        {
+          "sourceId": "04-incident_report",
+          "title": "Police incident record",
+          "category": "other",
+          "start": 6,
+          "end": 6
+        },
+        {
+          "sourceId": "06-handwriting",
+          "title": "Driver or owner statement",
+          "category": "other",
+          "start": 7,
+          "end": 7
+        },
+        {
+          "sourceId": "07-invoice",
+          "title": "Rental billing and winter condition record",
+          "category": "other",
+          "start": 8,
+          "end": 9
+        },
+        {
+          "sourceId": "09-form-1099-a",
+          "title": "2025 Form 1099-A supplemental tax test",
+          "category": "tax_1099a",
+          "start": 10,
+          "end": 10
+        },
+        {
+          "sourceId": "08-inspection",
+          "title": "Workshop damage inspection",
+          "category": "other",
+          "start": 11,
+          "end": 11
+        }
+      ],
+      "expectedRepair": {
+        "vehicle": "2023 Chevrolet Equinox LT",
+        "vin": "3GNAXUEG3PA517029",
+        "odometer": 41870
+      }
+    },
+    {
+      "id": "packet-10",
+      "sourceBatch": "auto-claim-batch-10",
+      "claimId": "BTU-26-717497",
+      "claimant": "Minh Tran",
+      "region": "OH",
+      "scenario": "commercial-delivery-downtime",
+      "file": "packets/packet-10.pdf",
+      "pages": 13,
+      "sha256": "408b92ebe2d82646b8a381712143d92860cee9c6432bda69f8bf89350ac866c8",
+      "expectedDocuments": [
+        {
+          "sourceId": "01-card",
+          "title": "Roadside membership card",
+          "category": "id_document",
+          "start": 1,
+          "end": 1
+        },
+        {
+          "sourceId": "02-policy",
+          "title": "Policy declarations and endorsements",
+          "category": "other",
+          "start": 2,
+          "end": 4
+        },
+        {
+          "sourceId": "03-claim_form",
+          "title": "Loss intake and assessment",
+          "category": "other",
+          "start": 5,
+          "end": 6
+        },
+        {
+          "sourceId": "04-incident_report",
+          "title": "Customer-reported incident record",
+          "category": "other",
+          "start": 7,
+          "end": 7
+        },
+        {
+          "sourceId": "05-estimate",
+          "title": "Itemized repair assessment",
+          "category": "repair_estimate",
+          "start": 8,
+          "end": 9
+        },
+        {
+          "sourceId": "06-handwriting",
+          "title": "Driver or owner statement",
+          "category": "other",
+          "start": 10,
+          "end": 10
+        },
+        {
+          "sourceId": "07-claim_form",
+          "title": "Fleet downtime and cargo classification",
+          "category": "other",
+          "start": 11,
+          "end": 11
+        },
+        {
+          "sourceId": "08-inspection",
+          "title": "Workshop damage inspection",
+          "category": "other",
+          "start": 12,
+          "end": 12
+        },
+        {
+          "sourceId": "09-form-1099-a",
+          "title": "2025 Form 1099-A supplemental tax test",
+          "category": "tax_1099a",
+          "start": 13,
+          "end": 13
+        }
+      ],
+      "expectedRepair": {
+        "vehicle": "2021 Ram ProMaster City",
+        "vin": "ZFBERFAB8MA517810",
+        "odometer": 84510
+      }
+    }
+  ]
+}
